@@ -1,0 +1,22 @@
+# Expo
+.expo/
+dist/
+node_modules/
+npm-debug.*
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+*.log
+
+# Build
+build/
+android/
+ios/
+
+# IDE
+.vscode/
+.idea/
